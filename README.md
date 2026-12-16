@@ -3,7 +3,7 @@
 One app for all SY tools: SY - ABNC, SY - OHO, SY - Shot and SY-Search, with one accessibility switch, Safe mode for
 banking apps, widgets, Quick Settings tiles and shortcuts for every action.
 
-**Latest version:** v1.0.6 · **Android:** 12 or newer · No ads, no tracking. Internet is used only to check for and
+**Latest version:** v1.0.10 · **Android:** 12 or newer · No ads, no tracking. Internet is used only to check for and
 download updates from this page.
 
 No root and no PC needed. Shizuku is optional.
